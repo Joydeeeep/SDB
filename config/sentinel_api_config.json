@@ -1,0 +1,25 @@
+{
+  "auth_type": "dataspace",
+
+  "client_id": "sh-7b3b94e7-80d7-4f4e-8888-26c3a6753a90",
+  "client_secret": "J6tgqlzzd5ZTLK6l1OTgcIGljfHbFSzJ",
+  "token_url": "https://identity.dataspace.copernicus.eu/auth/realms/CDSE/protocol/openid-connect/token",
+
+  "username": "",
+  "password": "",
+
+  "dataspace_search_url": "https://dataspace.copernicus.eu/resto/api/collections/Sentinel2/search.json",
+  "scihub_url": "https://scihub.copernicus.eu/dhus",
+
+  "download_options": {
+    "platformname": "Sentinel-2",
+    "processinglevel": "Level-2A",
+    "cloudcoverpercentage": [0, 20]
+  },
+
+  "search_options": {
+    "date_range_days": 180,
+    "max_products": 5,
+    "sort_by": "cloudcoverpercentage"
+  }
+}
